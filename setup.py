@@ -13,7 +13,7 @@ setup(
     url="https://github.com/ninjaroot-509/prepaynation_sdk",
     packages=find_packages(),
     install_requires=[
-        "requests>=2.20.0",
+        "requests>=2.27.1,<3",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",

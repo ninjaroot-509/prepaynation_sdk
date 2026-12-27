@@ -1,6 +1,6 @@
 [![PyPI version](https://img.shields.io/pypi/v/prepaynation_sdk.svg)](https://pypi.org/project/prepaynation_sdk/)
-\[![Python Version](https://img.shields.io/pypi/pyversions/prepaynation_sdk.svg)]
-\[![License](https://img.shields.io/github/license/ninjaroot-509/prepaynation_sdk.svg)]
+![Python Version](https://img.shields.io/pypi/pyversions/prepaynation_sdk.svg)
+![License](https://img.shields.io/github/license/ninjaroot-509/prepaynation_sdk.svg)
 
 ---
 
@@ -360,3 +360,7 @@ print(port_status)  # Ex: {'status': 'COMPLETED'}
 ## Licence
 
 MIT © ninjaroot-509
+
+## Tests hors ligne
+
+Installer avec `python -m pip install .`, puis lancer `python -m unittest discover -s tests -v`. Les réponses de solde sont simulées, sans appel au fournisseur.
