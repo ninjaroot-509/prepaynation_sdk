@@ -1,5 +1,4 @@
 import base64
-import json
 import requests
 
 
@@ -49,7 +48,7 @@ class PrepayNationClient:
 
         try:
             return resp.json()
-        except json.JSONDecodeError:
+        except requests.exceptions.JSONDecodeError:
             return {"error": "Réponse invalide (non JSON)", "raw": resp.text}
 
     def get_balance(self) -> dict:
